@@ -1,0 +1,11 @@
+[Unit]
+Description=Run auto_prune_docker.sh every 3 days
+
+[Timer]
+OnBootSec=@TIMER_BOOT_DELAY@
+OnUnitActiveSec=@TIMER_INTERVAL@
+Persistent=true
+Unit=auto_prune_docker.service
+
+[Install]
+WantedBy=timers.target

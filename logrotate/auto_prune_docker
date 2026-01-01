@@ -1,0 +1,9 @@
+@LOG_FILE@ {
+  size 5M
+  rotate 5
+  missingok
+  compress
+  delaycompress
+  notifempty
+  copytruncate
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Auto prune Docker cache
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-/etc/default/auto_prune_docker
+ExecStart=/usr/local/bin/auto_prune_docker.sh
